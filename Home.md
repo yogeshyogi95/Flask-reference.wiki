@@ -9,6 +9,6 @@
 > * Why Do we send it?
 > > * Because it allows the application instance to locate other files or modules such as templates, static file etc
 > * Example:
-> from  flask import Flask
-> app = Flask(__name__)
+> > from  flask import Flask
+> > app = Flask(__name__)
 
