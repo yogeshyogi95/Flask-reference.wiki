@@ -8,4 +8,8 @@
 > * Using the Flask class and by sending the __name__ as the argument to Flask class constructor
 > * Why Do we send it?
 > > * Because it allows the application instance to locate other files or modules such as templates, static file etc
+* What are routes and View functions?
+> * application instance needs to know what functions to run for each route requested by client
+
+
 
